@@ -1,0 +1,13 @@
+<resources>
+    <color name="bg">#0E1420</color>
+    <color name="bar">#141B2A</color>
+    <color name="line">#222B3D</color>
+    <color name="accent">#5B9BFF</color>
+    <color name="muted">#7D879A</color>
+    <style name="Uni" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bar</item>
+    </style>
+</resources>
