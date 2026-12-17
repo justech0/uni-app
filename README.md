@@ -1,6 +1,6 @@
 # üni
 
-SUBÜ öğrencileri için BYS, LMS, Rehber ve ÜniKart.ı tek uygulamada açan Android uygulaması. Altta dört sekme var, açılanlar arkada açık kalır; geçiş anında olur, oturum hatırlanır.
+SUBÜ öğrencileri için BYS, LMS, Rehber ve ÜniKart'ı tek uygulamada açan Android uygulaması. Altta dört sekme var, açılanlar arkada açık kalır; geçiş anında olur, oturum hatırlanır.
 
 - BYS: https://bys.subu.edu.tr/
 - LMS: https://student.lms.subu.edu.tr/
